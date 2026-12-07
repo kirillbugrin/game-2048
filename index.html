@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>2048</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1 class="title">2048</h1>
+      <div class="scores">
+        <div class="score-box">
+          <span class="score-label">SCORE</span>
+          <span class="score-value" id="score">0</span>
+          <span class="score-gain" id="score-gain"></span>
+        </div>
+        <div class="score-box">
+          <span class="score-label">BEST</span>
+          <span class="score-value" id="best">0</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="controls">
+      <button type="button" id="btn-new" class="btn">Новая игра</button>
+      <button type="button" id="btn-undo" class="btn" disabled>Отменить ход</button>
+    </div>
+    <p class="hint">Управление: Стрелки / WASD &nbsp;•&nbsp; Отмена: Ctrl+Z &nbsp;•&nbsp; Свайпы на поле</p>
+
+    <div class="board-wrapper">
+      <div class="board" id="board"></div>
+
+      <div class="overlay" id="overlay" hidden>
+        <div class="overlay-content">
+          <h2 class="overlay-title" id="overlay-title"></h2>
+          <p class="overlay-text" id="overlay-text"></p>
+          <div class="overlay-buttons" id="overlay-buttons"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
